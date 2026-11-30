@@ -5,6 +5,7 @@ import { supabase } from "@/lib/supabase";
 import Link from "next/link";
 import { ChefHat, AlertCircle, MailCheck } from "lucide-react";
 import { translateAuthError } from "@/lib/authErrors";
+import { validatePassword } from "@/lib/passwordRules";
 
 const fieldClass =
   "w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25";
@@ -21,28 +22,9 @@ export default function RegisterPage() {
     e.preventDefault();
     setError(null);
 
-    if (password !== confirmPassword) {
-      setError("Slaptažodžiai nesutampa.");
-      return;
-    }
-
-    if (password.length < 6) {
-      setError("Slaptažodis turi būti bent 6 simbolių.");
-      return;
-    }
-
-    if (password.length > 30) {
-      setError("Slaptažodis negali būti ilgesnis nei 30 simbolių.");
-      return;
-    }
-
-    if (password.toLowerCase() == password) {
-      setError("Slaptažodis turi turėti bent 1 didžiąją raidę.");
-      return;
-    }
-
-    if (!/[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/.test(password)) {
-      setError("Slaptažodis turi turėti bent vieną specialų simbolį (pvz. !@#$%).");
+    const passwordError = validatePassword(password, confirmPassword);
+    if (passwordError) {
+      setError(passwordError);
       return;
     }
 
