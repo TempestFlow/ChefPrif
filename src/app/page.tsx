@@ -9,12 +9,19 @@ import IngredientList from "@/components/IngredientList";
 import RecipeCard from "@/components/RecipeCard";
 import { Recipe } from "@/types/recipe";
 import { EMPTY_PREFERENCES, UserPreferences } from "@/types/preferences";
-import { MAX_HISTORY_PER_USER, RecipeHistoryEntry } from "@/types/recipeHistory";
 import { supabase } from "@/lib/supabase";
+import {
+  buildAuthHeaders,
+  getErrorMessage,
+  getRateLimitError,
+  getRecipeTitles,
+  isEmptyRecipeList,
+  requestRecipes,
+  saveHistoryLocally,
+} from "@/lib/recipeClient";
 
 const isDemo = !process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL === 'https://demo.supabase.co';
 const PREFERENCES_STORAGE_KEY = "userPreferences";
-const HISTORY_STORAGE_KEY = "recipeHistory";
 
 export default function Home() {
   const router = useRouter();
@@ -52,45 +59,29 @@ export default function Home() {
   }
 
   async function handleGenerateRecipes() {
+    // 1. Paspaudimų ribos patikrinimas
     const now = Date.now();
-    const elapsed = now - lastRequestRef.current;
-
-    if (elapsed < RATE_LIMIT_MS && lastRequestRef.current !== 0) {
-      const remaining = Math.ceil((RATE_LIMIT_MS - elapsed) / 1000);
-      setError(`Per dažnai spaudžiate mygtuką. Palaukite dar ${remaining} sek.`);
+    const rateLimitError = getRateLimitError(lastRequestRef.current, now, RATE_LIMIT_MS);
+    if (rateLimitError) {
+      setError(rateLimitError);
       return;
     }
 
+    // 2–4. Užklausos pradžia
     lastRequestRef.current = now;
     setIsLoading(true);
     setError(null);
 
-    const excludeTitles = recipes ? recipes.map((r) => r.title) : [];
+    const excludeTitles = getRecipeTitles(recipes);
 
     try {
+      // 5. Sesija ir 6. užklausa
       const { data: sessionData } = await supabase.auth.getSession();
-      const accessToken = sessionData.session?.access_token;
+      const headers = buildAuthHeaders(sessionData.session?.access_token);
+      const newRecipes = await requestRecipes({ ingredients, excludeTitles, preferences }, headers);
 
-      const headers: Record<string, string> = { "Content-Type": "application/json" };
-      if (accessToken) {
-        headers.Authorization = `Bearer ${accessToken}`;
-      }
-
-      const response = await fetch("/api/generate-recipe", {
-        method: "POST",
-        headers,
-        body: JSON.stringify({ ingredients, excludeTitles, preferences }),
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.error ?? "Nepavyko sugeneruoti receptų.");
-      }
-
-      const newRecipes: Recipe[] = data.recipes;
-
-      if (!newRecipes || newRecipes.length === 0) {
+      // 7. Rezultatas
+      if (isEmptyRecipeList(newRecipes)) {
         setError("Naujų receptų nerasta. Pabandykite pakeisti ingredientus.");
         return;
       }
@@ -100,27 +91,12 @@ export default function Home() {
 
       // REQ-7: Demo režime istorija saugoma vietinėje saugykloje (max 10 naujausių).
       if (isDemo) {
-        try {
-          const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
-          const existing: RecipeHistoryEntry[] = raw ? JSON.parse(raw) : [];
-          const now = new Date().toISOString();
-          const newEntries: RecipeHistoryEntry[] = newRecipes.map((recipe) => ({
-            id: `${Date.now()}-${recipe.title}`,
-            title: recipe.title,
-            recipe,
-            createdAt: now,
-          }));
-          const combined = [...newEntries, ...existing].slice(0, MAX_HISTORY_PER_USER);
-          localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(combined));
-        } catch {
-          // ignoruoti — istorija yra papildoma funkcija
-        }
+        saveHistoryLocally(newRecipes);
       }
     } catch (err) {
-      const message =
-        err instanceof Error ? err.message : "Nepavyko sugeneruoti receptų.";
-      setError(message);
+      setError(getErrorMessage(err, "Nepavyko sugeneruoti receptų."));
     } finally {
+      // 8. Pabaiga
       setIsLoading(false);
     }
   }
