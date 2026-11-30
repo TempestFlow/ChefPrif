@@ -77,7 +77,7 @@ describe("HistoryPage", () => {
     it("rodo žinutę, kai istorija tuščia", async () => {
       render(<HistoryPage />);
 
-      await screen.findByText(/Istorija tuščia/i, undefined, { timeout: 3000 });
+      expect(await screen.findByText(/Istorija tuščia/i, undefined, { timeout: 3000 })).toBeInTheDocument();
     });
 
     it("rodo iki 10 įrašų sąraše", async () => {

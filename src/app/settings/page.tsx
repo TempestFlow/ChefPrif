@@ -6,12 +6,7 @@ import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 import { ALLERGIES, DIETS } from "@/data/preferences";
 import { EMPTY_PREFERENCES, UserPreferences } from "@/types/preferences";
-
-const isDemo =
-  !process.env.NEXT_PUBLIC_SUPABASE_URL ||
-  process.env.NEXT_PUBLIC_SUPABASE_URL === "https://demo.supabase.co";
-
-const LOCAL_STORAGE_KEY = "userPreferences";
+import { isDemo, PREFERENCES_STORAGE_KEY } from "@/lib/config";
 
 type Status = { kind: "idle" } | { kind: "saving" } | { kind: "success"; text: string } | { kind: "error"; text: string };
 
@@ -43,7 +38,7 @@ export default function SettingsPage() {
   async function loadPreferences(accessToken: string): Promise<UserPreferences> {
     if (isDemo) {
       try {
-        const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+        const raw = localStorage.getItem(PREFERENCES_STORAGE_KEY);
         return raw ? (JSON.parse(raw) as UserPreferences) : EMPTY_PREFERENCES;
       } catch {
         return EMPTY_PREFERENCES;
@@ -73,7 +68,7 @@ export default function SettingsPage() {
 
     if (isDemo) {
       try {
-        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify({ allergies, diets }));
+        localStorage.setItem(PREFERENCES_STORAGE_KEY, JSON.stringify({ allergies, diets }));
         setStatus({ kind: "success", text: "Preferencijos išsaugotos (Demo režimas)." });
       } catch {
         setStatus({ kind: "error", text: "Nepavyko išsaugoti į vietinę saugyklą." });
@@ -101,7 +96,7 @@ export default function SettingsPage() {
       }
       // Atnaujinti ir vietinę saugyklą, kad pagrindinis puslapis matytų pakeitimus.
       try {
-        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify({ allergies, diets }));
+        localStorage.setItem(PREFERENCES_STORAGE_KEY, JSON.stringify({ allergies, diets }));
       } catch {
         // ignoruoti
       }

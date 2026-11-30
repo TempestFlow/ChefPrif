@@ -3,21 +3,15 @@ import { NextRequest, NextResponse } from "next/server";
 import { supabaseServer } from "@/lib/supabase";
 import { isValidAllergy, isValidDiet } from "@/data/preferences";
 import { EMPTY_PREFERENCES } from "@/types/preferences";
+import { getBearerToken } from "@/lib/bearerToken";
 
 const isDemo =
   !process.env.NEXT_PUBLIC_SUPABASE_URL ||
   process.env.NEXT_PUBLIC_SUPABASE_URL === "https://demo.supabase.co" ||
   !process.env.SUPABASE_SERVICE_ROLE_KEY;
 
-function getBearerToken(request: NextRequest): string | null {
-  const header = request.headers.get("authorization") ?? request.headers.get("Authorization");
-  if (!header) return null;
-  const match = header.match(/^Bearer\s+(.+)$/i);
-  return match ? match[1] : null;
-}
-
 async function resolveUserId(request: NextRequest): Promise<string | null> {
-  const token = getBearerToken(request);
+  const token = getBearerToken(request.headers.get("authorization"));
   if (!token) return null;
   const { data, error } = await supabaseServer.auth.getUser(token);
   if (error || !data.user) return null;

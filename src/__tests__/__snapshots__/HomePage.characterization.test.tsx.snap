@@ -1,0 +1,2594 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Snapshot'ai (HTML turi likti identiškas) kraunama (fetch dar neatsakė) 1`] = `
+<DocumentFragment>
+  <div
+    class="min-h-screen bg-[var(--bg)] text-[var(--ink)]"
+  >
+    <div
+      class="flex min-h-screen flex-col lg:flex-row items-start"
+    >
+      <main
+        class="px-5 py-10 sm:px-8 w-full lg:w-96 xl:w-[26rem] lg:min-h-screen lg:border-r border-[var(--border)] shrink-0"
+      >
+        <div
+          class="mb-10"
+        >
+          <div
+            class="flex items-start justify-between gap-2"
+          >
+            <div
+              class="flex items-center gap-2.5"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--primary)]/12 text-[var(--primary)]"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chef-hat"
+                  fill="none"
+                  height="22"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="22"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                  />
+                  <path
+                    d="M6 17h12"
+                  />
+                </svg>
+              </span>
+              <h1
+                class="font-display text-3xl font-semibold leading-none text-[var(--ink)]"
+              >
+                Fridge Chef
+              </h1>
+            </div>
+            <div
+              class="text-right"
+            >
+              <p
+                class="max-w-[10rem] truncate text-xs text-[var(--ink-muted)]"
+              >
+                vardas@pastas.lt
+              </p>
+              <div
+                class="mt-1 flex items-center justify-end gap-2.5 text-xs"
+              >
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/history"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-history"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                    />
+                    <path
+                      d="M3 3v5h5"
+                    />
+                    <path
+                      d="M12 7v5l4 2"
+                    />
+                  </svg>
+                  Istorija
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/settings"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-settings"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                    />
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="3"
+                    />
+                  </svg>
+                  Nustatymai
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <button
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-log-out"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m16 17 5-5-5-5"
+                    />
+                    <path
+                      d="M21 12H9"
+                    />
+                    <path
+                      d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+                    />
+                  </svg>
+                  Atsijungti
+                </button>
+              </div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-[var(--ink-muted)]"
+          >
+            Įveskite turimus ingredientus ir gaukite receptų pasiūlymus.
+          </p>
+        </div>
+        <section
+          class="mb-8"
+        >
+          <h2
+            class="font-display mb-4 text-xl font-semibold text-[var(--ink)]"
+          >
+            Mano ingredientai
+          </h2>
+          <div
+            class="w-full max-w-md"
+          >
+            <label
+              class="mb-2 block text-sm font-medium text-[var(--ink)]"
+              for="ingredient-input"
+            >
+              Įveskite ingredientą
+            </label>
+            <div
+              class="relative"
+            >
+              <div
+                class="flex gap-2"
+              >
+                <div
+                  class="relative flex-1"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+                    fill="none"
+                    height="16"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                  <input
+                    aria-autocomplete="list"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    autocomplete="off"
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25 pl-9"
+                    id="ingredient-input"
+                    placeholder="Pvz.: Pomidoras, Sviestas..."
+                    role="combobox"
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                class="mt-3 grid grid-cols-2 gap-2"
+              >
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-quantity"
+                  >
+                    Kiekis
+                  </label>
+                  <input
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-quantity"
+                    max="1000"
+                    min="1"
+                    placeholder="pvz.: 500"
+                    step="any"
+                    type="number"
+                    value=""
+                  />
+                </div>
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-unit"
+                  >
+                    Vienetai
+                  </label>
+                  <select
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-unit"
+                  >
+                    <option
+                      value="g"
+                    >
+                      g
+                    </option>
+                    <option
+                      value="kg"
+                    >
+                      kg
+                    </option>
+                    <option
+                      value="ml"
+                    >
+                      ml
+                    </option>
+                    <option
+                      value="l"
+                    >
+                      l
+                    </option>
+                    <option
+                      value="vnt."
+                    >
+                      vnt.
+                    </option>
+                    <option
+                      value="šaukštas"
+                    >
+                      šaukštas
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div
+                class="mt-3"
+              >
+                <button
+                  class="w-full rounded-lg px-5 py-2.5 text-sm font-medium transition-colors cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+                  disabled=""
+                  type="button"
+                >
+                  Pridėti
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2
+            class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+          >
+            Pridėti ingredientai (1)
+          </h2>
+          <div
+            class="space-y-3"
+          >
+            <button
+              class="inline-flex items-center gap-1.5 text-sm text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash2 lucide-trash-2"
+                fill="none"
+                height="14"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="14"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+              Pašalinti visus ingredientus
+            </button>
+            <div
+              class="flex flex-wrap gap-2"
+            >
+              <span
+                class="inline-flex items-center gap-1 rounded-full bg-[var(--secondary-soft)] py-1.5 pl-3 pr-1.5 text-sm font-medium text-[var(--secondary)]"
+              >
+                <button
+                  class="hover:underline focus:outline-none"
+                  type="button"
+                >
+                  Sviestas - pasirinktinis kiekis
+                </button>
+                <button
+                  aria-label="Pašalinti Sviestas - pasirinktinis kiekis"
+                  class="inline-flex h-5 w-5 items-center justify-center rounded-full text-[var(--secondary)] transition-colors hover:bg-[var(--secondary)] hover:text-white"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-x"
+                    fill="none"
+                    height="12"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                    width="12"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M18 6 6 18"
+                    />
+                    <path
+                      d="m6 6 12 12"
+                    />
+                  </svg>
+                </button>
+              </span>
+            </div>
+          </div>
+        </section>
+        <div
+          class="mt-8 space-y-2"
+        >
+          <button
+            class="inline-flex w-full max-w-md items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-all cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+            disabled=""
+            type="button"
+          >
+            <span
+              class="inline-block h-4 w-4 animate-spin rounded-full border-2 border-white/70 border-t-transparent"
+            />
+            Generuojama...
+          </button>
+        </div>
+        <div
+          class="mt-6 grid w-full max-w-md grid-cols-1 gap-2 sm:grid-cols-2"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--border)] bg-transparent text-[var(--ink)] hover:border-[var(--saved)]/30 hover:text-[var(--saved)] sm:col-span-2"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-bookmark"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+              />
+            </svg>
+            Išsaugoti
+          </button>
+        </div>
+      </main>
+      <section
+        class="flex-1 px-5 py-10 sm:px-8"
+      >
+        <h2
+          class="font-display mb-6 text-2xl font-semibold text-[var(--ink)]"
+        >
+          Generuojami receptai...
+        </h2>
+        <div
+          class="grid grid-cols-1 gap-6 xl:grid-cols-2"
+        >
+          <div
+            class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+          >
+            <div
+              class="mb-4 flex items-start justify-between gap-4"
+            >
+              <div
+                class="skeleton h-7 w-2/3 rounded-md"
+              />
+              <div
+                class="skeleton h-10 w-10 rounded-full"
+              />
+            </div>
+            <div
+              class="skeleton mb-5 h-4 w-1/3 rounded-md"
+            />
+            <div
+              class="mb-5 space-y-2"
+            >
+              <div
+                class="skeleton h-3 w-full rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-5/6 rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-4/6 rounded-md"
+              />
+            </div>
+            <div
+              class="space-y-2"
+            >
+              <div
+                class="skeleton h-3 w-full rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-3/4 rounded-md"
+              />
+            </div>
+          </div>
+          <div
+            class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+          >
+            <div
+              class="mb-4 flex items-start justify-between gap-4"
+            >
+              <div
+                class="skeleton h-7 w-2/3 rounded-md"
+              />
+              <div
+                class="skeleton h-10 w-10 rounded-full"
+              />
+            </div>
+            <div
+              class="skeleton mb-5 h-4 w-1/3 rounded-md"
+            />
+            <div
+              class="mb-5 space-y-2"
+            >
+              <div
+                class="skeleton h-3 w-full rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-5/6 rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-4/6 rounded-md"
+              />
+            </div>
+            <div
+              class="space-y-2"
+            >
+              <div
+                class="skeleton h-3 w-full rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-3/4 rounded-md"
+              />
+            </div>
+          </div>
+          <div
+            class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+          >
+            <div
+              class="mb-4 flex items-start justify-between gap-4"
+            >
+              <div
+                class="skeleton h-7 w-2/3 rounded-md"
+              />
+              <div
+                class="skeleton h-10 w-10 rounded-full"
+              />
+            </div>
+            <div
+              class="skeleton mb-5 h-4 w-1/3 rounded-md"
+            />
+            <div
+              class="mb-5 space-y-2"
+            >
+              <div
+                class="skeleton h-3 w-full rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-5/6 rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-4/6 rounded-md"
+              />
+            </div>
+            <div
+              class="space-y-2"
+            >
+              <div
+                class="skeleton h-3 w-full rounded-md"
+              />
+              <div
+                class="skeleton h-3 w-3/4 rounded-md"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Snapshot'ai (HTML turi likti identiškas) pradinis vaizdas 1`] = `
+<DocumentFragment>
+  <div
+    class="min-h-screen bg-[var(--bg)] text-[var(--ink)]"
+  >
+    <div
+      class="flex min-h-screen items-start justify-center"
+    >
+      <main
+        class="px-5 py-10 sm:px-8 w-full max-w-2xl"
+      >
+        <div
+          class="mb-10"
+        >
+          <div
+            class="flex items-start justify-between gap-2"
+          >
+            <div
+              class="flex items-center gap-2.5"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--primary)]/12 text-[var(--primary)]"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chef-hat"
+                  fill="none"
+                  height="22"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="22"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                  />
+                  <path
+                    d="M6 17h12"
+                  />
+                </svg>
+              </span>
+              <h1
+                class="font-display text-3xl font-semibold leading-none text-[var(--ink)]"
+              >
+                Fridge Chef
+              </h1>
+            </div>
+            <div
+              class="text-right"
+            >
+              <p
+                class="max-w-[10rem] truncate text-xs text-[var(--ink-muted)]"
+              >
+                vardas@pastas.lt
+              </p>
+              <div
+                class="mt-1 flex items-center justify-end gap-2.5 text-xs"
+              >
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/history"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-history"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                    />
+                    <path
+                      d="M3 3v5h5"
+                    />
+                    <path
+                      d="M12 7v5l4 2"
+                    />
+                  </svg>
+                  Istorija
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/settings"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-settings"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                    />
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="3"
+                    />
+                  </svg>
+                  Nustatymai
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <button
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-log-out"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m16 17 5-5-5-5"
+                    />
+                    <path
+                      d="M21 12H9"
+                    />
+                    <path
+                      d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+                    />
+                  </svg>
+                  Atsijungti
+                </button>
+              </div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-[var(--ink-muted)]"
+          >
+            Įveskite turimus ingredientus ir gaukite receptų pasiūlymus.
+          </p>
+        </div>
+        <section
+          class="mb-8"
+        >
+          <h2
+            class="font-display mb-4 text-xl font-semibold text-[var(--ink)]"
+          >
+            Mano ingredientai
+          </h2>
+          <div
+            class="w-full max-w-md"
+          >
+            <label
+              class="mb-2 block text-sm font-medium text-[var(--ink)]"
+              for="ingredient-input"
+            >
+              Įveskite ingredientą
+            </label>
+            <div
+              class="relative"
+            >
+              <div
+                class="flex gap-2"
+              >
+                <div
+                  class="relative flex-1"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+                    fill="none"
+                    height="16"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                  <input
+                    aria-autocomplete="list"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    autocomplete="off"
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25 pl-9"
+                    id="ingredient-input"
+                    placeholder="Pvz.: Pomidoras, Sviestas..."
+                    role="combobox"
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                class="mt-3 grid grid-cols-2 gap-2"
+              >
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-quantity"
+                  >
+                    Kiekis
+                  </label>
+                  <input
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-quantity"
+                    max="1000"
+                    min="1"
+                    placeholder="pvz.: 500"
+                    step="any"
+                    type="number"
+                    value=""
+                  />
+                </div>
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-unit"
+                  >
+                    Vienetai
+                  </label>
+                  <select
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-unit"
+                  >
+                    <option
+                      value="g"
+                    >
+                      g
+                    </option>
+                    <option
+                      value="kg"
+                    >
+                      kg
+                    </option>
+                    <option
+                      value="ml"
+                    >
+                      ml
+                    </option>
+                    <option
+                      value="l"
+                    >
+                      l
+                    </option>
+                    <option
+                      value="vnt."
+                    >
+                      vnt.
+                    </option>
+                    <option
+                      value="šaukštas"
+                    >
+                      šaukštas
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div
+                class="mt-3"
+              >
+                <button
+                  class="w-full rounded-lg px-5 py-2.5 text-sm font-medium transition-colors cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+                  disabled=""
+                  type="button"
+                >
+                  Pridėti
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2
+            class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+          >
+            Pridėti ingredientai (0)
+          </h2>
+          <p
+            class="text-sm italic text-[var(--ink-muted)]"
+          >
+            Kol kas nepridėta jokių ingredientų.
+          </p>
+        </section>
+        <div
+          class="mt-6 grid w-full max-w-md grid-cols-1 gap-2 sm:grid-cols-2"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--border)] bg-transparent text-[var(--ink)] hover:border-[var(--saved)]/30 hover:text-[var(--saved)] sm:col-span-2"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-bookmark"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+              />
+            </svg>
+            Išsaugoti
+          </button>
+        </div>
+      </main>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Snapshot'ai (HTML turi likti identiškas) su ingredientais 1`] = `
+<DocumentFragment>
+  <div
+    class="min-h-screen bg-[var(--bg)] text-[var(--ink)]"
+  >
+    <div
+      class="flex min-h-screen items-start justify-center"
+    >
+      <main
+        class="px-5 py-10 sm:px-8 w-full max-w-2xl"
+      >
+        <div
+          class="mb-10"
+        >
+          <div
+            class="flex items-start justify-between gap-2"
+          >
+            <div
+              class="flex items-center gap-2.5"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--primary)]/12 text-[var(--primary)]"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chef-hat"
+                  fill="none"
+                  height="22"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="22"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                  />
+                  <path
+                    d="M6 17h12"
+                  />
+                </svg>
+              </span>
+              <h1
+                class="font-display text-3xl font-semibold leading-none text-[var(--ink)]"
+              >
+                Fridge Chef
+              </h1>
+            </div>
+            <div
+              class="text-right"
+            >
+              <p
+                class="max-w-[10rem] truncate text-xs text-[var(--ink-muted)]"
+              >
+                vardas@pastas.lt
+              </p>
+              <div
+                class="mt-1 flex items-center justify-end gap-2.5 text-xs"
+              >
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/history"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-history"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                    />
+                    <path
+                      d="M3 3v5h5"
+                    />
+                    <path
+                      d="M12 7v5l4 2"
+                    />
+                  </svg>
+                  Istorija
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/settings"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-settings"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                    />
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="3"
+                    />
+                  </svg>
+                  Nustatymai
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <button
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-log-out"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m16 17 5-5-5-5"
+                    />
+                    <path
+                      d="M21 12H9"
+                    />
+                    <path
+                      d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+                    />
+                  </svg>
+                  Atsijungti
+                </button>
+              </div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-[var(--ink-muted)]"
+          >
+            Įveskite turimus ingredientus ir gaukite receptų pasiūlymus.
+          </p>
+        </div>
+        <section
+          class="mb-8"
+        >
+          <h2
+            class="font-display mb-4 text-xl font-semibold text-[var(--ink)]"
+          >
+            Mano ingredientai
+          </h2>
+          <div
+            class="w-full max-w-md"
+          >
+            <label
+              class="mb-2 block text-sm font-medium text-[var(--ink)]"
+              for="ingredient-input"
+            >
+              Įveskite ingredientą
+            </label>
+            <div
+              class="relative"
+            >
+              <div
+                class="flex gap-2"
+              >
+                <div
+                  class="relative flex-1"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+                    fill="none"
+                    height="16"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                  <input
+                    aria-autocomplete="list"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    autocomplete="off"
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25 pl-9"
+                    id="ingredient-input"
+                    placeholder="Pvz.: Pomidoras, Sviestas..."
+                    role="combobox"
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                class="mt-3 grid grid-cols-2 gap-2"
+              >
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-quantity"
+                  >
+                    Kiekis
+                  </label>
+                  <input
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-quantity"
+                    max="1000"
+                    min="1"
+                    placeholder="pvz.: 500"
+                    step="any"
+                    type="number"
+                    value=""
+                  />
+                </div>
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-unit"
+                  >
+                    Vienetai
+                  </label>
+                  <select
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-unit"
+                  >
+                    <option
+                      value="g"
+                    >
+                      g
+                    </option>
+                    <option
+                      value="kg"
+                    >
+                      kg
+                    </option>
+                    <option
+                      value="ml"
+                    >
+                      ml
+                    </option>
+                    <option
+                      value="l"
+                    >
+                      l
+                    </option>
+                    <option
+                      value="vnt."
+                    >
+                      vnt.
+                    </option>
+                    <option
+                      value="šaukštas"
+                    >
+                      šaukštas
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div
+                class="mt-3"
+              >
+                <button
+                  class="w-full rounded-lg px-5 py-2.5 text-sm font-medium transition-colors cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+                  disabled=""
+                  type="button"
+                >
+                  Pridėti
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2
+            class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+          >
+            Pridėti ingredientai (2)
+          </h2>
+          <div
+            class="space-y-3"
+          >
+            <button
+              class="inline-flex items-center gap-1.5 text-sm text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash2 lucide-trash-2"
+                fill="none"
+                height="14"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="14"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+              Pašalinti visus ingredientus
+            </button>
+            <div
+              class="flex flex-wrap gap-2"
+            >
+              <span
+                class="inline-flex items-center gap-1 rounded-full bg-[var(--secondary-soft)] py-1.5 pl-3 pr-1.5 text-sm font-medium text-[var(--secondary)]"
+              >
+                <button
+                  class="hover:underline focus:outline-none"
+                  type="button"
+                >
+                  Sviestas - 200 g
+                </button>
+                <button
+                  aria-label="Pašalinti Sviestas - 200 g"
+                  class="inline-flex h-5 w-5 items-center justify-center rounded-full text-[var(--secondary)] transition-colors hover:bg-[var(--secondary)] hover:text-white"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-x"
+                    fill="none"
+                    height="12"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                    width="12"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M18 6 6 18"
+                    />
+                    <path
+                      d="m6 6 12 12"
+                    />
+                  </svg>
+                </button>
+              </span>
+              <span
+                class="inline-flex items-center gap-1 rounded-full bg-[var(--secondary-soft)] py-1.5 pl-3 pr-1.5 text-sm font-medium text-[var(--secondary)]"
+              >
+                <button
+                  class="hover:underline focus:outline-none"
+                  type="button"
+                >
+                  Pomidoras - pasirinktinis kiekis
+                </button>
+                <button
+                  aria-label="Pašalinti Pomidoras - pasirinktinis kiekis"
+                  class="inline-flex h-5 w-5 items-center justify-center rounded-full text-[var(--secondary)] transition-colors hover:bg-[var(--secondary)] hover:text-white"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-x"
+                    fill="none"
+                    height="12"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                    width="12"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M18 6 6 18"
+                    />
+                    <path
+                      d="m6 6 12 12"
+                    />
+                  </svg>
+                </button>
+              </span>
+            </div>
+          </div>
+        </section>
+        <div
+          class="mt-8 space-y-2"
+        >
+          <button
+            class="inline-flex w-full max-w-md items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] hover:shadow-[0_6px_18px_rgba(198,107,61,0.32)] active:translate-y-px"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-search"
+              fill="none"
+              height="16"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="16"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m21 21-4.34-4.34"
+              />
+              <circle
+                cx="11"
+                cy="11"
+                r="8"
+              />
+            </svg>
+            Ieškoti receptų
+          </button>
+        </div>
+        <div
+          class="mt-6 grid w-full max-w-md grid-cols-1 gap-2 sm:grid-cols-2"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--border)] bg-transparent text-[var(--ink)] hover:border-[var(--saved)]/30 hover:text-[var(--saved)] sm:col-span-2"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-bookmark"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+              />
+            </svg>
+            Išsaugoti
+          </button>
+        </div>
+      </main>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Snapshot'ai (HTML turi likti identiškas) sugeneruoti receptai 1`] = `
+<DocumentFragment>
+  <div
+    class="min-h-screen bg-[var(--bg)] text-[var(--ink)]"
+  >
+    <div
+      class="flex min-h-screen flex-col lg:flex-row items-start"
+    >
+      <main
+        class="px-5 py-10 sm:px-8 w-full lg:w-96 xl:w-[26rem] lg:min-h-screen lg:border-r border-[var(--border)] shrink-0"
+      >
+        <div
+          class="mb-10"
+        >
+          <div
+            class="flex items-start justify-between gap-2"
+          >
+            <div
+              class="flex items-center gap-2.5"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--primary)]/12 text-[var(--primary)]"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chef-hat"
+                  fill="none"
+                  height="22"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="22"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                  />
+                  <path
+                    d="M6 17h12"
+                  />
+                </svg>
+              </span>
+              <h1
+                class="font-display text-3xl font-semibold leading-none text-[var(--ink)]"
+              >
+                Fridge Chef
+              </h1>
+            </div>
+            <div
+              class="text-right"
+            >
+              <p
+                class="max-w-[10rem] truncate text-xs text-[var(--ink-muted)]"
+              >
+                vardas@pastas.lt
+              </p>
+              <div
+                class="mt-1 flex items-center justify-end gap-2.5 text-xs"
+              >
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/history"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-history"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                    />
+                    <path
+                      d="M3 3v5h5"
+                    />
+                    <path
+                      d="M12 7v5l4 2"
+                    />
+                  </svg>
+                  Istorija
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/settings"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-settings"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                    />
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="3"
+                    />
+                  </svg>
+                  Nustatymai
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <button
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-log-out"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m16 17 5-5-5-5"
+                    />
+                    <path
+                      d="M21 12H9"
+                    />
+                    <path
+                      d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+                    />
+                  </svg>
+                  Atsijungti
+                </button>
+              </div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-[var(--ink-muted)]"
+          >
+            Įveskite turimus ingredientus ir gaukite receptų pasiūlymus.
+          </p>
+        </div>
+        <section
+          class="mb-8"
+        >
+          <h2
+            class="font-display mb-4 text-xl font-semibold text-[var(--ink)]"
+          >
+            Mano ingredientai
+          </h2>
+          <div
+            class="w-full max-w-md"
+          >
+            <label
+              class="mb-2 block text-sm font-medium text-[var(--ink)]"
+              for="ingredient-input"
+            >
+              Įveskite ingredientą
+            </label>
+            <div
+              class="relative"
+            >
+              <div
+                class="flex gap-2"
+              >
+                <div
+                  class="relative flex-1"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+                    fill="none"
+                    height="16"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                  <input
+                    aria-autocomplete="list"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    autocomplete="off"
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25 pl-9"
+                    id="ingredient-input"
+                    placeholder="Pvz.: Pomidoras, Sviestas..."
+                    role="combobox"
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                class="mt-3 grid grid-cols-2 gap-2"
+              >
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-quantity"
+                  >
+                    Kiekis
+                  </label>
+                  <input
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-quantity"
+                    max="1000"
+                    min="1"
+                    placeholder="pvz.: 500"
+                    step="any"
+                    type="number"
+                    value=""
+                  />
+                </div>
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-unit"
+                  >
+                    Vienetai
+                  </label>
+                  <select
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-unit"
+                  >
+                    <option
+                      value="g"
+                    >
+                      g
+                    </option>
+                    <option
+                      value="kg"
+                    >
+                      kg
+                    </option>
+                    <option
+                      value="ml"
+                    >
+                      ml
+                    </option>
+                    <option
+                      value="l"
+                    >
+                      l
+                    </option>
+                    <option
+                      value="vnt."
+                    >
+                      vnt.
+                    </option>
+                    <option
+                      value="šaukštas"
+                    >
+                      šaukštas
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div
+                class="mt-3"
+              >
+                <button
+                  class="w-full rounded-lg px-5 py-2.5 text-sm font-medium transition-colors cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+                  disabled=""
+                  type="button"
+                >
+                  Pridėti
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2
+            class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+          >
+            Pridėti ingredientai (1)
+          </h2>
+          <div
+            class="space-y-3"
+          >
+            <button
+              class="inline-flex items-center gap-1.5 text-sm text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash2 lucide-trash-2"
+                fill="none"
+                height="14"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="14"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+              Pašalinti visus ingredientus
+            </button>
+            <div
+              class="flex flex-wrap gap-2"
+            >
+              <span
+                class="inline-flex items-center gap-1 rounded-full bg-[var(--secondary-soft)] py-1.5 pl-3 pr-1.5 text-sm font-medium text-[var(--secondary)]"
+              >
+                <button
+                  class="hover:underline focus:outline-none"
+                  type="button"
+                >
+                  Sviestas - pasirinktinis kiekis
+                </button>
+                <button
+                  aria-label="Pašalinti Sviestas - pasirinktinis kiekis"
+                  class="inline-flex h-5 w-5 items-center justify-center rounded-full text-[var(--secondary)] transition-colors hover:bg-[var(--secondary)] hover:text-white"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-x"
+                    fill="none"
+                    height="12"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2.5"
+                    viewBox="0 0 24 24"
+                    width="12"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M18 6 6 18"
+                    />
+                    <path
+                      d="m6 6 12 12"
+                    />
+                  </svg>
+                </button>
+              </span>
+            </div>
+          </div>
+        </section>
+        <div
+          class="mt-8 space-y-2"
+        >
+          <button
+            class="inline-flex w-full max-w-md items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] hover:shadow-[0_6px_18px_rgba(198,107,61,0.32)] active:translate-y-px"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-search"
+              fill="none"
+              height="16"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="16"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m21 21-4.34-4.34"
+              />
+              <circle
+                cx="11"
+                cy="11"
+                r="8"
+              />
+            </svg>
+            Ieškoti receptų
+          </button>
+        </div>
+        <div
+          class="mt-6 grid w-full max-w-md grid-cols-1 gap-2 sm:grid-cols-2"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--primary)]/40 bg-[var(--primary)]/8 text-[var(--primary)] "
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-search"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m21 21-4.34-4.34"
+              />
+              <circle
+                cx="11"
+                cy="11"
+                r="8"
+              />
+            </svg>
+            Sugeneruoti
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--border)] bg-transparent text-[var(--ink)] hover:border-[var(--saved)]/30 hover:text-[var(--saved)] "
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-bookmark"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+              />
+            </svg>
+            Išsaugoti
+          </button>
+        </div>
+      </main>
+      <section
+        class="flex-1 px-5 py-10 sm:px-8"
+      >
+        <h2
+          class="font-display mb-6 text-2xl font-semibold text-[var(--ink)]"
+        >
+          Sugeneruoti receptai (2)
+        </h2>
+        <div
+          class="grid grid-cols-1 gap-6 xl:grid-cols-2"
+        >
+          <article
+            class="animate-fade-in-up rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.08)] transition-shadow hover:shadow-[0_8px_24px_rgba(166,124,82,0.12)]"
+          >
+            <div
+              class="mb-4 flex items-start justify-between gap-4"
+            >
+              <h3
+                class="font-display text-2xl font-semibold leading-tight text-[var(--ink)]"
+              >
+                Omletas
+              </h3>
+              <div
+                class="flex shrink-0 items-center gap-2"
+              >
+                <button
+                  class="inline-flex h-10 w-10 items-center justify-center rounded-full border transition-all border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--saved)]/40 hover:text-[var(--saved)]"
+                  data-testid="save-recipe"
+                  title="Išsaugoti receptą"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-heart"
+                    fill="none"
+                    height="20"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="20"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[var(--ink-muted)]"
+            >
+              <span
+                class="inline-flex items-center gap-1.5"
+              >
+                <span
+                  aria-hidden="true"
+                  class="h-1.5 w-1.5 rounded-full bg-[var(--secondary)]"
+                />
+                2 porcijos
+              </span>
+              <span
+                aria-hidden="true"
+                class="text-[var(--border)]"
+              >
+                ·
+              </span>
+              <span>
+                ~300 kcal / porcijai
+              </span>
+            </div>
+            <div
+              class="mb-5"
+            >
+              <h4
+                class="mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+              >
+                Ingredientai
+              </h4>
+              <ul
+                class="space-y-1"
+              >
+                <li
+                  class="flex gap-2 text-sm text-[var(--ink)]"
+                >
+                  <span
+                    aria-hidden="true"
+                    class="text-[var(--secondary)]"
+                  >
+                    •
+                  </span>
+                  <span>
+                    Omletas ingredientas
+                  </span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h4
+                class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+              >
+                Gaminimo žingsniai
+              </h4>
+              <ol
+                class="space-y-2.5"
+              >
+                <li
+                  class="flex gap-3 text-sm leading-relaxed text-[var(--ink)]"
+                >
+                  <span
+                    class="font-display flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--primary)]/12 text-xs font-semibold text-[var(--primary)]"
+                  >
+                    1
+                  </span>
+                  <span
+                    class="pt-0.5"
+                  >
+                    Omletas žingsnis
+                  </span>
+                </li>
+              </ol>
+            </div>
+          </article>
+          <article
+            class="animate-fade-in-up rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.08)] transition-shadow hover:shadow-[0_8px_24px_rgba(166,124,82,0.12)]"
+          >
+            <div
+              class="mb-4 flex items-start justify-between gap-4"
+            >
+              <h3
+                class="font-display text-2xl font-semibold leading-tight text-[var(--ink)]"
+              >
+                Blynai
+              </h3>
+              <div
+                class="flex shrink-0 items-center gap-2"
+              >
+                <button
+                  class="inline-flex h-10 w-10 items-center justify-center rounded-full border transition-all border-transparent bg-[var(--saved)]/12 text-[var(--saved)]"
+                  data-testid="save-recipe"
+                  title="Pašalinti iš išsaugotų"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-heart"
+                    fill="currentColor"
+                    height="20"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="20"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[var(--ink-muted)]"
+            >
+              <span
+                class="inline-flex items-center gap-1.5"
+              >
+                <span
+                  aria-hidden="true"
+                  class="h-1.5 w-1.5 rounded-full bg-[var(--secondary)]"
+                />
+                2 porcijos
+              </span>
+              <span
+                aria-hidden="true"
+                class="text-[var(--border)]"
+              >
+                ·
+              </span>
+              <span>
+                ~300 kcal / porcijai
+              </span>
+            </div>
+            <div
+              class="mb-5"
+            >
+              <h4
+                class="mb-2 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+              >
+                Ingredientai
+              </h4>
+              <ul
+                class="space-y-1"
+              >
+                <li
+                  class="flex gap-2 text-sm text-[var(--ink)]"
+                >
+                  <span
+                    aria-hidden="true"
+                    class="text-[var(--secondary)]"
+                  >
+                    •
+                  </span>
+                  <span>
+                    Blynai ingredientas
+                  </span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h4
+                class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+              >
+                Gaminimo žingsniai
+              </h4>
+              <ol
+                class="space-y-2.5"
+              >
+                <li
+                  class="flex gap-3 text-sm leading-relaxed text-[var(--ink)]"
+                >
+                  <span
+                    class="font-display flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--primary)]/12 text-xs font-semibold text-[var(--primary)]"
+                  >
+                    1
+                  </span>
+                  <span
+                    class="pt-0.5"
+                  >
+                    Blynai žingsnis
+                  </span>
+                </li>
+              </ol>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Snapshot'ai (HTML turi likti identiškas) tuščias išsaugotų sąrašas 1`] = `
+<DocumentFragment>
+  <div
+    class="min-h-screen bg-[var(--bg)] text-[var(--ink)]"
+  >
+    <div
+      class="flex min-h-screen flex-col lg:flex-row items-start"
+    >
+      <main
+        class="px-5 py-10 sm:px-8 w-full lg:w-96 xl:w-[26rem] lg:min-h-screen lg:border-r border-[var(--border)] shrink-0"
+      >
+        <div
+          class="mb-10"
+        >
+          <div
+            class="flex items-start justify-between gap-2"
+          >
+            <div
+              class="flex items-center gap-2.5"
+            >
+              <span
+                aria-hidden="true"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--primary)]/12 text-[var(--primary)]"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chef-hat"
+                  fill="none"
+                  height="22"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="22"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                  />
+                  <path
+                    d="M6 17h12"
+                  />
+                </svg>
+              </span>
+              <h1
+                class="font-display text-3xl font-semibold leading-none text-[var(--ink)]"
+              >
+                Fridge Chef
+              </h1>
+            </div>
+            <div
+              class="text-right"
+            >
+              <p
+                class="max-w-[10rem] truncate text-xs text-[var(--ink-muted)]"
+              >
+                vardas@pastas.lt
+              </p>
+              <div
+                class="mt-1 flex items-center justify-end gap-2.5 text-xs"
+              >
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/history"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-history"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                    />
+                    <path
+                      d="M3 3v5h5"
+                    />
+                    <path
+                      d="M12 7v5l4 2"
+                    />
+                  </svg>
+                  Istorija
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <a
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--primary)]"
+                  href="/settings"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-settings"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                    />
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="3"
+                    />
+                  </svg>
+                  Nustatymai
+                </a>
+                <span
+                  aria-hidden="true"
+                  class="text-[var(--border)]"
+                >
+                  •
+                </span>
+                <button
+                  class="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
+                  type="button"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-log-out"
+                    fill="none"
+                    height="11"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="11"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m16 17 5-5-5-5"
+                    />
+                    <path
+                      d="M21 12H9"
+                    />
+                    <path
+                      d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+                    />
+                  </svg>
+                  Atsijungti
+                </button>
+              </div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-[var(--ink-muted)]"
+          >
+            Įveskite turimus ingredientus ir gaukite receptų pasiūlymus.
+          </p>
+        </div>
+        <section
+          class="mb-8"
+        >
+          <h2
+            class="font-display mb-4 text-xl font-semibold text-[var(--ink)]"
+          >
+            Mano ingredientai
+          </h2>
+          <div
+            class="w-full max-w-md"
+          >
+            <label
+              class="mb-2 block text-sm font-medium text-[var(--ink)]"
+              for="ingredient-input"
+            >
+              Įveskite ingredientą
+            </label>
+            <div
+              class="relative"
+            >
+              <div
+                class="flex gap-2"
+              >
+                <div
+                  class="relative flex-1"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[var(--ink-muted)]"
+                    fill="none"
+                    height="16"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                  <input
+                    aria-autocomplete="list"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    autocomplete="off"
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25 pl-9"
+                    id="ingredient-input"
+                    placeholder="Pvz.: Pomidoras, Sviestas..."
+                    role="combobox"
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                class="mt-3 grid grid-cols-2 gap-2"
+              >
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-quantity"
+                  >
+                    Kiekis
+                  </label>
+                  <input
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-quantity"
+                    max="1000"
+                    min="1"
+                    placeholder="pvz.: 500"
+                    step="any"
+                    type="number"
+                    value=""
+                  />
+                </div>
+                <div>
+                  <label
+                    class="mb-1 block text-xs font-medium text-[var(--ink-muted)]"
+                    for="ingredient-unit"
+                  >
+                    Vienetai
+                  </label>
+                  <select
+                    class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+                    id="ingredient-unit"
+                  >
+                    <option
+                      value="g"
+                    >
+                      g
+                    </option>
+                    <option
+                      value="kg"
+                    >
+                      kg
+                    </option>
+                    <option
+                      value="ml"
+                    >
+                      ml
+                    </option>
+                    <option
+                      value="l"
+                    >
+                      l
+                    </option>
+                    <option
+                      value="vnt."
+                    >
+                      vnt.
+                    </option>
+                    <option
+                      value="šaukštas"
+                    >
+                      šaukštas
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div
+                class="mt-3"
+              >
+                <button
+                  class="w-full rounded-lg px-5 py-2.5 text-sm font-medium transition-colors cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+                  disabled=""
+                  type="button"
+                >
+                  Pridėti
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2
+            class="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
+          >
+            Pridėti ingredientai (0)
+          </h2>
+          <p
+            class="text-sm italic text-[var(--ink-muted)]"
+          >
+            Kol kas nepridėta jokių ingredientų.
+          </p>
+        </section>
+        <div
+          class="mt-6 grid w-full max-w-md grid-cols-1 gap-2 sm:grid-cols-2"
+        >
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--border)] bg-transparent text-[var(--ink)] hover:border-[var(--primary)]/30 hover:text-[var(--primary)] cursor-not-allowed opacity-50"
+            disabled=""
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-search"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m21 21-4.34-4.34"
+              />
+              <circle
+                cx="11"
+                cy="11"
+                r="8"
+              />
+            </svg>
+            Sugeneruoti
+          </button>
+          <button
+            class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors border-[var(--saved)]/40 bg-[var(--saved)]/10 text-[var(--saved)] "
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-bookmark"
+              fill="none"
+              height="14"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+              />
+            </svg>
+            Išsaugoti
+          </button>
+        </div>
+      </main>
+      <section
+        class="flex-1 px-5 py-10 sm:px-8"
+      >
+        <h2
+          class="font-display mb-6 text-2xl font-semibold text-[var(--ink)]"
+        >
+          Išsaugoti receptai (0)
+        </h2>
+        <div
+          class="flex flex-col items-center justify-center rounded-2xl border border-dashed border-[var(--border)] bg-[var(--surface)]/40 px-6 py-16 text-center"
+        >
+          <span
+            aria-hidden="true"
+            class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-full bg-[var(--saved)]/10 text-[var(--saved)]"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-bookmark-plus"
+              fill="none"
+              height="22"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="22"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 7v6"
+              />
+              <path
+                d="M15 10H9"
+              />
+              <path
+                d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+              />
+            </svg>
+          </span>
+          <p
+            class="font-display text-lg font-semibold text-[var(--ink)]"
+          >
+            Dar neturite išsaugotų receptų
+          </p>
+          <p
+            class="mt-1 max-w-sm text-sm text-[var(--ink-muted)]"
+          >
+            Sugeneravę receptą, paspauskite širdelę, kad jį išsaugotumėte į savo kolekciją.
+          </p>
+        </div>
+      </section>
+    </div>
+  </div>
+</DocumentFragment>
+`;

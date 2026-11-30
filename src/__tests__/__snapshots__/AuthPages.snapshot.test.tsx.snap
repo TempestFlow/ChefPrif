@@ -1,0 +1,1000 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`LoginPage snapshot'ai klaida 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Prisijunkite prie paskyros
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value="vardas@pastas.lt"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="current-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <div
+          class="flex items-start gap-2 rounded-lg border border-[var(--primary)]/25 bg-[var(--danger-soft)] px-3 py-2 text-sm text-[var(--danger)]"
+          role="alert"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-alert mt-0.5 shrink-0"
+            fill="none"
+            height="16"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <line
+              x1="12"
+              x2="12"
+              y1="8"
+              y2="12"
+            />
+            <line
+              x1="12"
+              x2="12.01"
+              y1="16"
+              y2="16"
+            />
+          </svg>
+          <span>
+            Neteisingas el. paštas arba slaptažodis.
+          </span>
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] active:translate-y-px"
+          type="submit"
+        >
+          Prisijungti
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Neturite paskyros? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/register"
+        >
+          Registruotis
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`LoginPage snapshot'ai kraunama (užklausa vyksta) 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Prisijunkite prie paskyros
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value="vardas@pastas.lt"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="current-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+          disabled=""
+          type="submit"
+        >
+          Jungiamasi...
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Neturite paskyros? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/register"
+        >
+          Registruotis
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`LoginPage snapshot'ai pradinė būsena 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Prisijunkite prie paskyros
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value=""
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="current-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value=""
+          />
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] active:translate-y-px"
+          type="submit"
+        >
+          Prisijungti
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Neturite paskyros? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/register"
+        >
+          Registruotis
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`RegisterPage snapshot'ai kliento validacijos klaida 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Sukurkite naują paskyrą
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value="vardas@pastas.lt"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="confirmPassword"
+          >
+            Pakartokite slaptažodį
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="confirmPassword"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Kitas123!"
+          />
+        </div>
+        <div
+          class="flex items-start gap-2 rounded-lg border border-[var(--primary)]/25 bg-[var(--danger-soft)] px-3 py-2 text-sm text-[var(--danger)]"
+          role="alert"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-alert mt-0.5 shrink-0"
+            fill="none"
+            height="16"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <line
+              x1="12"
+              x2="12"
+              y1="8"
+              y2="12"
+            />
+            <line
+              x1="12"
+              x2="12.01"
+              y1="16"
+              y2="16"
+            />
+          </svg>
+          <span>
+            Slaptažodžiai nesutampa.
+          </span>
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] active:translate-y-px"
+          type="submit"
+        >
+          Registruotis
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Jau turite paskyrą? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/login"
+        >
+          Prisijungti
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`RegisterPage snapshot'ai kraunama (užklausa vyksta) 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Sukurkite naują paskyrą
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value="vardas@pastas.lt"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="confirmPassword"
+          >
+            Pakartokite slaptažodį
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="confirmPassword"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
+          disabled=""
+          type="submit"
+        >
+          Kuriama paskyra...
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Jau turite paskyrą? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/login"
+        >
+          Prisijungti
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`RegisterPage snapshot'ai pradinė būsena 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Sukurkite naują paskyrą
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value=""
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value=""
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="confirmPassword"
+          >
+            Pakartokite slaptažodį
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="confirmPassword"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value=""
+          />
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] active:translate-y-px"
+          type="submit"
+        >
+          Registruotis
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Jau turite paskyrą? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/login"
+        >
+          Prisijungti
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`RegisterPage snapshot'ai serverio klaida 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm"
+    >
+      <div
+        class="mb-8 flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chef-hat"
+            fill="none"
+            height="26"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="26"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+            />
+            <path
+              d="M6 17h12"
+            />
+          </svg>
+        </span>
+        <h1
+          class="font-display text-3xl font-semibold text-[var(--ink)]"
+        >
+          Fridge Chef
+        </h1>
+        <p
+          class="mt-1 text-sm text-[var(--ink-muted)]"
+        >
+          Sukurkite naują paskyrą
+        </p>
+      </div>
+      <form
+        class="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
+      >
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="email"
+          >
+            El. paštas
+          </label>
+          <input
+            autocomplete="email"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="email"
+            placeholder="jusu@pastas.lt"
+            required=""
+            type="email"
+            value="vardas@pastas.lt"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="password"
+          >
+            Slaptažodis
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="password"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <div>
+          <label
+            class="mb-1 block text-sm font-medium text-[var(--ink)]"
+            for="confirmPassword"
+          >
+            Pakartokite slaptažodį
+          </label>
+          <input
+            autocomplete="new-password"
+            class="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25"
+            id="confirmPassword"
+            placeholder="••••••••"
+            required=""
+            type="password"
+            value="Testas123!"
+          />
+        </div>
+        <div
+          class="flex items-start gap-2 rounded-lg border border-[var(--primary)]/25 bg-[var(--danger-soft)] px-3 py-2 text-sm text-[var(--danger)]"
+          role="alert"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-alert mt-0.5 shrink-0"
+            fill="none"
+            height="16"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <line
+              x1="12"
+              x2="12"
+              y1="8"
+              y2="12"
+            />
+            <line
+              x1="12"
+              x2="12.01"
+              y1="16"
+              y2="16"
+            />
+          </svg>
+          <span>
+            Šis el. paštas jau užregistruotas.
+          </span>
+        </div>
+        <button
+          class="w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] active:translate-y-px"
+          type="submit"
+        >
+          Registruotis
+        </button>
+      </form>
+      <p
+        class="mt-6 text-center text-sm text-[var(--ink-muted)]"
+      >
+        Jau turite paskyrą? 
+        <a
+          class="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+          href="/login"
+        >
+          Prisijungti
+        </a>
+      </p>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`RegisterPage snapshot'ai sėkminga registracija 1`] = `
+<DocumentFragment>
+  <div
+    class="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10"
+  >
+    <div
+      class="w-full max-w-sm text-center"
+    >
+      <span
+        aria-hidden="true"
+        class="mx-auto mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary-soft)] text-[var(--secondary)]"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-mail-check"
+          fill="none"
+          height="28"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="28"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"
+          />
+          <path
+            d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
+          />
+          <path
+            d="m16 19 2 2 4-4"
+          />
+        </svg>
+      </span>
+      <h2
+        class="font-display text-2xl font-semibold text-[var(--ink)]"
+      >
+        Patikrinkite el. paštą
+      </h2>
+      <p
+        class="mt-2 text-sm text-[var(--ink-muted)]"
+      >
+        Išsiuntėme patvirtinimo nuorodą į 
+        <strong
+          class="text-[var(--ink)]"
+        >
+          vardas@pastas.lt
+        </strong>
+        . Paspauskite joje esančią nuorodą, kad aktyvuotumėte paskyrą.
+      </p>
+      <a
+        class="mt-6 inline-block text-sm font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
+        href="/login"
+      >
+        ← Grįžti į prisijungimą
+      </a>
+    </div>
+  </div>
+</DocumentFragment>
+`;
