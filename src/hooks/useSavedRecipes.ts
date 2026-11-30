@@ -4,6 +4,9 @@ import { useState } from "react";
 import { Recipe } from "@/types/recipe";
 import { SAVED_RECIPES_STORAGE_KEY } from "@/lib/config";
 
+const SAVE_ERROR_MESSAGE = "Nepavyko išsaugoti recepto. Bandykite dar kartą.";
+const UNSAVE_ERROR_MESSAGE = "Nepavyko pašalinti recepto. Bandykite dar kartą.";
+
 interface UseSavedRecipesOptions {
   isDemo: boolean;
   setError: (error: string | null) => void;
@@ -35,8 +38,24 @@ export function useSavedRecipes({ isDemo, setError }: UseSavedRecipesOptions) {
     }
   }
 
-  // Pastaba: fetch be await – tyčia nekeista (žr. ND2 „Tolesni darbai“),
-  // nes atsakymo laukimas ir būsenos atstatymas keistų elgseną.
+  // Siunčia išsaugojimą / pašalinimą į serverį ir laukia atsakymo.
+  // Jei serveris atmetė arba nepavyko prisijungti – grąžina ankstesnį sąrašą ir parodo klaidą.
+  async function persistToggle(url: string, recipe: Recipe, previous: Recipe[], errorMessage: string) {
+    try {
+      const response = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ recipe }),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    } catch {
+      setSavedRecipes(previous);
+      setError(errorMessage);
+    }
+  }
+
+  // UI atnaujinamas iš karto (optimistiškai); persistToggle klaidas apdoroja pati,
+  // todėl jos Promise sąmoningai nelaukiamas (void).
   function toggleSave(recipe: Recipe) {
     const isCurrentlySaved = savedRecipes.some(r => r.title === recipe.title);
     if (isCurrentlySaved) {
@@ -45,11 +64,7 @@ export function useSavedRecipes({ isDemo, setError }: UseSavedRecipesOptions) {
       if (isDemo) {
         localStorage.setItem(SAVED_RECIPES_STORAGE_KEY, JSON.stringify(newSaved));
       } else {
-        fetch('/api/recipes/unsave', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ recipe }),
-        });
+        void persistToggle('/api/recipes/unsave', recipe, savedRecipes, UNSAVE_ERROR_MESSAGE);
       }
     } else {
       const newSaved = [...savedRecipes, recipe];
@@ -57,11 +72,7 @@ export function useSavedRecipes({ isDemo, setError }: UseSavedRecipesOptions) {
       if (isDemo) {
         localStorage.setItem(SAVED_RECIPES_STORAGE_KEY, JSON.stringify(newSaved));
       } else {
-        fetch('/api/recipes/save', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ recipe }),
-        });
+        void persistToggle('/api/recipes/save', recipe, savedRecipes, SAVE_ERROR_MESSAGE);
       }
     }
   }

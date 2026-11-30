@@ -1,6 +1,6 @@
 // ND2 B-R2: useSavedRecipes hook testai (renderHook).
 // isDemo perduodamas parametru, todėl abu režimai testuojami be env triukų.
-import { renderHook, act } from "@testing-library/react";
+import { renderHook, act, waitFor } from "@testing-library/react";
 import { useSavedRecipes } from "@/hooks/useSavedRecipes";
 import { Recipe } from "@/types/recipe";
 
@@ -95,5 +95,63 @@ describe("useSavedRecipes ne demo režimu", () => {
     expect(fetchMock).toHaveBeenLastCalledWith("/api/recipes/unsave", request);
     expect(result.current.savedRecipes).toEqual([]);
     expect(localStorage.getItem("savedRecipes")).toBeNull();
+  });
+});
+
+// Taisymas (fix): toggleSave laukia serverio atsakymo ir nepavykus atstato būseną.
+describe("toggleSave laukia serverio atsakymo (ne demo)", () => {
+  const SAVE_ERROR = "Nepavyko išsaugoti recepto. Bandykite dar kartą.";
+  const UNSAVE_ERROR = "Nepavyko pašalinti recepto. Bandykite dar kartą.";
+
+  // [veiksmas, sąrašas prieš, sąrašas po paspaudimo, klaidos tekstas]
+  const actions: [string, Recipe[], Recipe[], string][] = [
+    ["išsaugojimas", [], [recipe], SAVE_ERROR],
+    ["pašalinimas", [recipe], [], UNSAVE_ERROR],
+  ];
+
+  // Hook'as ne demo režimu su jau įkeltais išsaugotais receptais.
+  async function renderNonDemo(initial: Recipe[]) {
+    respond({ recipes: initial });
+    const { result } = renderHook(() => useSavedRecipes({ isDemo: false, setError }));
+    await act(() => result.current.loadSavedRecipes());
+    return result;
+  }
+
+  // Palaukia, kol pasibaigs visi jau paleisti Promise (setTimeout vykdomas po jų).
+  async function flushPromises() {
+    await act(() => new Promise((resolve) => setTimeout(resolve, 0)));
+  }
+
+  it.each(actions)("%s: ok → būsena lieka pakeista, klaidos nėra", async (_name, before, after) => {
+    const result = await renderNonDemo(before);
+    respond({}, true);
+
+    act(() => result.current.toggleSave(recipe));
+    await flushPromises();
+
+    expect(result.current.savedRecipes).toEqual(after);
+    expect(setError).not.toHaveBeenCalled();
+  });
+
+  it.each(actions)("%s: atsakymas ne ok → būsena atstatoma, rodoma klaida", async (_name, before, after, message) => {
+    const result = await renderNonDemo(before);
+    respond({}, false);
+
+    act(() => result.current.toggleSave(recipe));
+    expect(result.current.savedRecipes).toEqual(after); // optimistinis atnaujinimas
+
+    await waitFor(() => expect(result.current.savedRecipes).toEqual(before));
+    expect(setError).toHaveBeenCalledWith(message);
+  });
+
+  it.each(actions)("%s: fetch meta klaidą → būsena atstatoma, rodoma klaida", async (_name, before, after, message) => {
+    const result = await renderNonDemo(before);
+    fetchMock.mockRejectedValueOnce(new Error("tinklas"));
+
+    act(() => result.current.toggleSave(recipe));
+    expect(result.current.savedRecipes).toEqual(after); // optimistinis atnaujinimas
+
+    await waitFor(() => expect(result.current.savedRecipes).toEqual(before));
+    expect(setError).toHaveBeenCalledWith(message);
   });
 });
