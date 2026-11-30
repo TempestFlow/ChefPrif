@@ -1,31 +1,20 @@
 // Task 2.2 (Logic): API route — priima ingredientus, grąžina receptus
 // REQ-7: po sėkmingo generavimo automatiškai įrašo receptus į istoriją.
+// ND2 A-R3: POST tik koordinuoja etapus, o jų logika – lib/generateRecipeRequest.ts.
 import { NextRequest, NextResponse } from "next/server";
 import { generateRecipes } from "@/lib/generateRecipes";
-import { EMPTY_PREFERENCES, UserPreferences } from "@/types/preferences";
-import { resolveUserIdFromBearer, saveRecipesToHistory } from "@/lib/recipeHistory";
+import {
+  GenerateRecipeInput,
+  generateErrorMessage,
+  parseGenerateRecipeBody,
+  saveHistorySafely,
+} from "@/lib/generateRecipeRequest";
 
 export async function POST(request: NextRequest) {
-  let ingredients: string[];
-
-  let excludeTitles: string[] = [];
-  let preferences: UserPreferences = EMPTY_PREFERENCES;
-
+  // 1. Išanalizuoti užklausą
+  let input: GenerateRecipeInput;
   try {
-    const body = await request.json();
-    ingredients = body.ingredients;
-    excludeTitles = Array.isArray(body.excludeTitles) ? body.excludeTitles : [];
-
-    if (body.preferences && typeof body.preferences === "object") {
-      preferences = {
-        allergies: Array.isArray(body.preferences.allergies)
-          ? body.preferences.allergies.filter((v: unknown) => typeof v === "string")
-          : [],
-        diets: Array.isArray(body.preferences.diets)
-          ? body.preferences.diets.filter((v: unknown) => typeof v === "string")
-          : [],
-      };
-    }
+    input = parseGenerateRecipeBody(await request.json());
   } catch {
     return NextResponse.json(
       { error: "Neteisingas užklausos formatas." },
@@ -33,7 +22,8 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  // AC-1: Validuojame ingredientų sąrašą
+  // 2. Patikrinti (AC-1: ingredientų sąrašas negali būti tuščias)
+  const { ingredients, excludeTitles, preferences } = input;
   if (!Array.isArray(ingredients) || ingredients.length === 0) {
     return NextResponse.json(
       { error: "Ingredientų sąrašas yra tuščias." },
@@ -42,34 +32,17 @@ export async function POST(request: NextRequest) {
   }
 
   try {
+    // 3. Sugeneruoti
     const recipes = await generateRecipes(ingredients, excludeTitles, preferences);
 
-    // REQ-7: Įrašome į istoriją, jei vartotojas prisijungęs (turi Bearer tokeną).
-    // Klaida čia neturi nutraukti atsakymo — istorija yra papildoma funkcija.
-    try {
-      const userId = await resolveUserIdFromBearer(request.headers.get("authorization"));
-      if (userId) {
-        await saveRecipesToHistory(userId, recipes);
-      }
-    } catch (historyError) {
-      console.error("[generate-recipe] Istorijos įrašymo klaida:", historyError);
-    }
+    // 4. Įrašyti istoriją (REQ-7)
+    await saveHistorySafely(request.headers.get("authorization"), recipes);
 
+    // 5. Atsakyti
     return NextResponse.json({ recipes });
   } catch (error) {
     // AC-4: Klaida registruojama žurnale
     console.error("[generate-recipe] Klaida:", error);
-
-    const isTimeout =
-      error instanceof Error && error.message.includes("timeout");
-
-    return NextResponse.json(
-      {
-        error: isTimeout
-          ? "Užklausa užtruko per ilgai. Bandykite dar kartą."
-          : "Nepavyko sugeneruoti receptų. Bandykite dar kartą.",
-      },
-      { status: 500 }
-    );
+    return NextResponse.json({ error: generateErrorMessage(error) }, { status: 500 });
   }
 }
