@@ -1,41 +1,40 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { Search, Bookmark, ChefHat, AlertCircle, LogOut, BookmarkPlus, History, Settings } from "lucide-react";
 import IngredientInput from "@/components/IngredientInput";
 import IngredientList from "@/components/IngredientList";
 import RecipeCard from "@/components/RecipeCard";
-import { Recipe } from "@/types/recipe";
-import { EMPTY_PREFERENCES, UserPreferences } from "@/types/preferences";
-import { supabase } from "@/lib/supabase";
-import {
-  buildAuthHeaders,
-  getErrorMessage,
-  getRateLimitError,
-  getRecipeTitles,
-  isEmptyRecipeList,
-  requestRecipes,
-  saveHistoryLocally,
-} from "@/lib/recipeClient";
+import { useSession } from "@/hooks/useSession";
+import { useSavedRecipes } from "@/hooks/useSavedRecipes";
+import { usePreferences } from "@/hooks/usePreferences";
+import { useRecipeGenerator } from "@/hooks/useRecipeGenerator";
 
 const isDemo = !process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL === 'https://demo.supabase.co';
-const PREFERENCES_STORAGE_KEY = "userPreferences";
 
 export default function Home() {
-  const router = useRouter();
-  const [userEmail, setUserEmail] = useState<string | null>(null);
+  // Būsenos, kurias keičia keli handler'iai, laikomos čia ir perduodamos hooks.
   const [ingredients, setIngredients] = useState<string[]>([]);
   const [editingIngredient, setEditingIngredient] = useState<string | null>(null);
-  const [recipes, setRecipes] = useState<Recipe[] | null>(null);
-  const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [savedRecipes, setSavedRecipes] = useState<Recipe[]>([]);
   const [showSaved, setShowSaved] = useState(false);
-  const [preferences, setPreferences] = useState<UserPreferences>(EMPTY_PREFERENCES);
-  const lastRequestRef = useRef<number>(0);
-  const RATE_LIMIT_MS = 10000;
+
+  const { savedRecipes, loadSavedRecipes, toggleSave } = useSavedRecipes({ isDemo, setError });
+  const { preferences, loadPreferences } = usePreferences({ isDemo });
+  // Įkeliant: vienas getSession(), tada išsaugoti receptai ir preferencijos.
+  const { userEmail, logout, getAccessToken } = useSession((accessToken) => {
+    loadSavedRecipes();
+    loadPreferences(accessToken);
+  });
+  const { recipes, isLoading, generateRecipes } = useRecipeGenerator({
+    isDemo,
+    ingredients,
+    preferences,
+    getAccessToken,
+    setError,
+    setShowSaved,
+  });
 
   function handleAddIngredient(ingredient: string) {
     setIngredients((prev) => [...prev, ingredient]);
@@ -58,147 +57,10 @@ export default function Home() {
     setEditingIngredient(null);
   }
 
-  async function handleGenerateRecipes() {
-    // 1. Paspaudimų ribos patikrinimas
-    const now = Date.now();
-    const rateLimitError = getRateLimitError(lastRequestRef.current, now, RATE_LIMIT_MS);
-    if (rateLimitError) {
-      setError(rateLimitError);
-      return;
-    }
-
-    // 2–4. Užklausos pradžia
-    lastRequestRef.current = now;
-    setIsLoading(true);
-    setError(null);
-
-    const excludeTitles = getRecipeTitles(recipes);
-
-    try {
-      // 5. Sesija ir 6. užklausa
-      const { data: sessionData } = await supabase.auth.getSession();
-      const headers = buildAuthHeaders(sessionData.session?.access_token);
-      const newRecipes = await requestRecipes({ ingredients, excludeTitles, preferences }, headers);
-
-      // 7. Rezultatas
-      if (isEmptyRecipeList(newRecipes)) {
-        setError("Naujų receptų nerasta. Pabandykite pakeisti ingredientus.");
-        return;
-      }
-
-      setRecipes(newRecipes);
-      setShowSaved(false);
-
-      // REQ-7: Demo režime istorija saugoma vietinėje saugykloje (max 10 naujausių).
-      if (isDemo) {
-        saveHistoryLocally(newRecipes);
-      }
-    } catch (err) {
-      setError(getErrorMessage(err, "Nepavyko sugeneruoti receptų."));
-    } finally {
-      // 8. Pabaiga
-      setIsLoading(false);
-    }
-  }
-
   async function handleShowSavedRecipes() {
     setError(null);
     await loadSavedRecipes();
     setShowSaved(true);
-  }
-
-  async function loadSavedRecipes() {
-    if (isDemo) {
-      const stored = localStorage.getItem('savedRecipes');
-      if (stored) {
-        setSavedRecipes(JSON.parse(stored));
-      } else {
-        setSavedRecipes([]);
-      }
-    } else {
-      try {
-        const response = await fetch("/api/recipes/saved");
-        const data = await response.json();
-        if (response.ok) {
-          setSavedRecipes(data.recipes);
-        } else {
-          setError(data.error ?? "Nepavyko įkelti išsaugotų receptų.");
-        }
-      } catch (err) {
-        setError("Nepavyko įkelti išsaugotų receptų.");
-      }
-    }
-  }
-
-  function handleToggleSave(recipe: Recipe) {
-    const isCurrentlySaved = savedRecipes.some(r => r.title === recipe.title);
-    if (isCurrentlySaved) {
-      const newSaved = savedRecipes.filter(r => r.title !== recipe.title);
-      setSavedRecipes(newSaved);
-      if (isDemo) {
-        localStorage.setItem('savedRecipes', JSON.stringify(newSaved));
-      } else {
-        fetch('/api/recipes/unsave', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ recipe }),
-        });
-      }
-    } else {
-      const newSaved = [...savedRecipes, recipe];
-      setSavedRecipes(newSaved);
-      if (isDemo) {
-        localStorage.setItem('savedRecipes', JSON.stringify(newSaved));
-      } else {
-        fetch('/api/recipes/save', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ recipe }),
-        });
-      }
-    }
-  }
-
-  async function loadPreferences(accessToken: string) {
-    if (isDemo) {
-      try {
-        const raw = localStorage.getItem(PREFERENCES_STORAGE_KEY);
-        if (raw) setPreferences(JSON.parse(raw) as UserPreferences);
-      } catch {
-        // ignoruoti
-      }
-      return;
-    }
-    try {
-      const response = await fetch("/api/user/preferences", {
-        headers: { Authorization: `Bearer ${accessToken}` },
-      });
-      if (!response.ok) return;
-      const data = await response.json();
-      setPreferences({
-        allergies: Array.isArray(data.allergies) ? data.allergies : [],
-        diets: Array.isArray(data.diets) ? data.diets : [],
-      });
-    } catch {
-      // ignoruoti — receptai vis tiek generuosis be filtrų
-    }
-  }
-
-  useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => {
-      if (!data.session) {
-        router.replace("/login");
-        return;
-      }
-      setUserEmail(data.session.user.email ?? null);
-      loadSavedRecipes();
-      loadPreferences(data.session.access_token);
-    });
-  }, []);
-
-  async function handleLogout() {
-    await supabase.auth.signOut();
-    router.push("/login");
   }
 
   const hasRecipes = recipes !== null;
@@ -259,7 +121,7 @@ export default function Home() {
                     <span className="text-[var(--border)]" aria-hidden>•</span>
                     <button
                       type="button"
-                      onClick={handleLogout}
+                      onClick={logout}
                       className="inline-flex items-center gap-1 text-[var(--ink-muted)] transition-colors hover:text-[var(--saved)]"
                     >
                       <LogOut size={11} aria-hidden />
@@ -305,7 +167,7 @@ export default function Home() {
             <div className="mt-8 space-y-2">
               <button
                 type="button"
-                onClick={handleGenerateRecipes}
+                onClick={generateRecipes}
                 disabled={isLoading || ingredients.length === 0}
                 className={`inline-flex w-full max-w-md items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-all ${
                   isLoading || ingredients.length === 0
@@ -396,7 +258,7 @@ export default function Home() {
                     key={index}
                     recipe={recipe}
                     isSaved={savedRecipes.some(r => r.title === recipe.title)}
-                    onToggleSave={() => handleToggleSave(recipe)}
+                    onToggleSave={() => toggleSave(recipe)}
                   />
                 ))}
               </div>
