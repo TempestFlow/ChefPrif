@@ -7,13 +7,7 @@ import RecipeCard from "@/components/RecipeCard";
 import { Recipe } from "@/types/recipe";
 import { RecipeHistoryEntry } from "@/types/recipeHistory";
 import { supabase } from "@/lib/supabase";
-
-const isDemo =
-  !process.env.NEXT_PUBLIC_SUPABASE_URL ||
-  process.env.NEXT_PUBLIC_SUPABASE_URL === "https://demo.supabase.co";
-
-const HISTORY_STORAGE_KEY = "recipeHistory";
-const SAVED_RECIPES_KEY = "savedRecipes";
+import { isDemo, HISTORY_STORAGE_KEY, SAVED_RECIPES_STORAGE_KEY } from "@/lib/config";
 
 function formatDate(iso: string): string {
   try {
@@ -83,7 +77,7 @@ export default function HistoryPage() {
   function loadSavedRecipesLocal() {
     if (!isDemo) return;
     try {
-      const raw = localStorage.getItem(SAVED_RECIPES_KEY);
+      const raw = localStorage.getItem(SAVED_RECIPES_STORAGE_KEY);
       if (raw) setSavedRecipes(JSON.parse(raw));
     } catch {
       // ignoruoti
@@ -99,7 +93,7 @@ export default function HistoryPage() {
 
     if (isDemo) {
       try {
-        localStorage.setItem(SAVED_RECIPES_KEY, JSON.stringify(newSaved));
+        localStorage.setItem(SAVED_RECIPES_STORAGE_KEY, JSON.stringify(newSaved));
       } catch {
         // ignoruoti
       }

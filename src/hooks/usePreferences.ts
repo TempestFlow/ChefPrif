@@ -2,8 +2,7 @@
 // Demo režime – iš localStorage, kitaip – iš API.
 import { useState } from "react";
 import { EMPTY_PREFERENCES, UserPreferences } from "@/types/preferences";
-
-const PREFERENCES_STORAGE_KEY = "userPreferences";
+import { PREFERENCES_STORAGE_KEY } from "@/lib/config";
 
 interface UsePreferencesOptions {
   isDemo: boolean;

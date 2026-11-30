@@ -2,6 +2,7 @@
 // Demo režime naudojama localStorage, kitaip – API.
 import { useState } from "react";
 import { Recipe } from "@/types/recipe";
+import { SAVED_RECIPES_STORAGE_KEY } from "@/lib/config";
 
 interface UseSavedRecipesOptions {
   isDemo: boolean;
@@ -13,7 +14,7 @@ export function useSavedRecipes({ isDemo, setError }: UseSavedRecipesOptions) {
 
   async function loadSavedRecipes() {
     if (isDemo) {
-      const stored = localStorage.getItem('savedRecipes');
+      const stored = localStorage.getItem(SAVED_RECIPES_STORAGE_KEY);
       if (stored) {
         setSavedRecipes(JSON.parse(stored));
       } else {
@@ -42,7 +43,7 @@ export function useSavedRecipes({ isDemo, setError }: UseSavedRecipesOptions) {
       const newSaved = savedRecipes.filter(r => r.title !== recipe.title);
       setSavedRecipes(newSaved);
       if (isDemo) {
-        localStorage.setItem('savedRecipes', JSON.stringify(newSaved));
+        localStorage.setItem(SAVED_RECIPES_STORAGE_KEY, JSON.stringify(newSaved));
       } else {
         fetch('/api/recipes/unsave', {
           method: 'POST',
@@ -54,7 +55,7 @@ export function useSavedRecipes({ isDemo, setError }: UseSavedRecipesOptions) {
       const newSaved = [...savedRecipes, recipe];
       setSavedRecipes(newSaved);
       if (isDemo) {
-        localStorage.setItem('savedRecipes', JSON.stringify(newSaved));
+        localStorage.setItem(SAVED_RECIPES_STORAGE_KEY, JSON.stringify(newSaved));
       } else {
         fetch('/api/recipes/save', {
           method: 'POST',

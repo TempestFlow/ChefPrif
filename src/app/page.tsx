@@ -11,8 +11,7 @@ import { useSession } from "@/hooks/useSession";
 import { useSavedRecipes } from "@/hooks/useSavedRecipes";
 import { usePreferences } from "@/hooks/usePreferences";
 import { useRecipeGenerator } from "@/hooks/useRecipeGenerator";
-
-const isDemo = !process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL === 'https://demo.supabase.co';
+import { isDemo } from "@/lib/config";
 
 export default function Home() {
   // Būsenos, kurias keičia keli handler'iai, laikomos čia ir perduodamos hooks.

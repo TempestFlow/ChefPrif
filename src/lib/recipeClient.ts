@@ -3,8 +3,7 @@
 import { Recipe } from "@/types/recipe";
 import { UserPreferences } from "@/types/preferences";
 import { MAX_HISTORY_PER_USER, RecipeHistoryEntry } from "@/types/recipeHistory";
-
-const HISTORY_STORAGE_KEY = "recipeHistory";
+import { HISTORY_STORAGE_KEY } from "@/lib/config";
 
 export interface GenerateRecipesPayload {
   ingredients: string[];
