@@ -3,12 +3,13 @@
 import { useState } from "react";
 import { supabase } from "@/lib/supabase";
 import Link from "next/link";
-import { ChefHat, AlertCircle, MailCheck } from "lucide-react";
+import { MailCheck } from "lucide-react";
+import AuthLayout from "@/components/auth/AuthLayout";
+import FormField from "@/components/auth/FormField";
+import AuthAlert from "@/components/auth/AuthAlert";
+import SubmitButton from "@/components/auth/SubmitButton";
 import { translateAuthError } from "@/lib/authErrors";
 import { validatePassword } from "@/lib/passwordRules";
-
-const fieldClass =
-  "w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 text-sm text-[var(--ink)] placeholder-[var(--ink-muted)]/70 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/25";
 
 export default function RegisterPage() {
   const [email, setEmail] = useState("");
@@ -71,117 +72,42 @@ export default function RegisterPage() {
   }
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-10">
-      <div className="w-full max-w-sm">
-        <div className="mb-8 flex flex-col items-center text-center">
-          <span
-            className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--primary)]/12 text-[var(--primary)]"
-            aria-hidden
-          >
-            <ChefHat size={26} />
-          </span>
-          <h1 className="font-display text-3xl font-semibold text-[var(--ink)]">
-            Fridge Chef
-          </h1>
-          <p className="mt-1 text-sm text-[var(--ink-muted)]">
-            Sukurkite naują paskyrą
-          </p>
-        </div>
-
-        <form
-          onSubmit={handleRegister}
-          className="space-y-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-[0_2px_12px_rgba(166,124,82,0.06)]"
-        >
-          <div>
-            <label
-              htmlFor="email"
-              className="mb-1 block text-sm font-medium text-[var(--ink)]"
-            >
-              El. paštas
-            </label>
-            <input
-              id="email"
-              type="email"
-              required
-              autoComplete="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className={fieldClass}
-              placeholder="jusu@pastas.lt"
-            />
-          </div>
-
-          <div>
-            <label
-              htmlFor="password"
-              className="mb-1 block text-sm font-medium text-[var(--ink)]"
-            >
-              Slaptažodis
-            </label>
-            <input
-              id="password"
-              type="password"
-              required
-              autoComplete="new-password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              className={fieldClass}
-              placeholder="••••••••"
-            />
-          </div>
-
-          <div>
-            <label
-              htmlFor="confirmPassword"
-              className="mb-1 block text-sm font-medium text-[var(--ink)]"
-            >
-              Pakartokite slaptažodį
-            </label>
-            <input
-              id="confirmPassword"
-              type="password"
-              required
-              autoComplete="new-password"
-              value={confirmPassword}
-              onChange={(e) => setConfirmPassword(e.target.value)}
-              className={fieldClass}
-              placeholder="••••••••"
-            />
-          </div>
-
-          {error && (
-            <div
-              className="flex items-start gap-2 rounded-lg border border-[var(--primary)]/25 bg-[var(--danger-soft)] px-3 py-2 text-sm text-[var(--danger)]"
-              role="alert"
-            >
-              <AlertCircle size={16} className="mt-0.5 shrink-0" aria-hidden />
-              <span>{error}</span>
-            </div>
-          )}
-
-          <button
-            type="submit"
-            disabled={isLoading}
-            className={`w-full rounded-lg px-5 py-2.5 text-sm font-semibold transition-all ${
-              isLoading
-                ? "cursor-not-allowed bg-[var(--border)] text-[var(--ink-muted)]"
-                : "bg-[var(--primary)] text-white shadow-[0_4px_14px_rgba(198,107,61,0.25)] hover:bg-[var(--primary-hover)] active:translate-y-px"
-            }`}
-          >
-            {isLoading ? "Kuriama paskyra..." : "Registruotis"}
-          </button>
-        </form>
-
-        <p className="mt-6 text-center text-sm text-[var(--ink-muted)]">
-          Jau turite paskyrą?{" "}
-          <Link
-            href="/login"
-            className="font-medium text-[var(--primary)] hover:text-[var(--primary-hover)]"
-          >
-            Prisijungti
-          </Link>
-        </p>
-      </div>
-    </div>
+    <AuthLayout
+      subtitle="Sukurkite naują paskyrą"
+      onSubmit={handleRegister}
+      footerText="Jau turite paskyrą?"
+      footerLinkHref="/login"
+      footerLinkLabel="Prisijungti"
+    >
+      <FormField
+        id="email"
+        label="El. paštas"
+        type="email"
+        autoComplete="email"
+        value={email}
+        onChange={setEmail}
+        placeholder="jusu@pastas.lt"
+      />
+      <FormField
+        id="password"
+        label="Slaptažodis"
+        type="password"
+        autoComplete="new-password"
+        value={password}
+        onChange={setPassword}
+        placeholder="••••••••"
+      />
+      <FormField
+        id="confirmPassword"
+        label="Pakartokite slaptažodį"
+        type="password"
+        autoComplete="new-password"
+        value={confirmPassword}
+        onChange={setConfirmPassword}
+        placeholder="••••••••"
+      />
+      <AuthAlert message={error} />
+      <SubmitButton isLoading={isLoading} label="Registruotis" loadingLabel="Kuriama paskyra..." />
+    </AuthLayout>
   );
 }
