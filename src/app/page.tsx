@@ -23,9 +23,11 @@ export default function Home() {
   const { savedRecipes, loadSavedRecipes, toggleSave } = useSavedRecipes({ isDemo, setError });
   const { preferences, loadPreferences } = usePreferences({ isDemo });
   // Įkeliant: vienas getSession(), tada išsaugoti receptai ir preferencijos.
+  // void – rezultato sąmoningai nelaukiama: abi funkcijos pačios atnaujina
+  // būseną, o tinklo klaidas apdoroja viduje.
   const { userEmail, logout, getAccessToken } = useSession((accessToken) => {
-    loadSavedRecipes();
-    loadPreferences(accessToken);
+    void loadSavedRecipes();
+    void loadPreferences(accessToken);
   });
   const { recipes, isLoading, generateRecipes } = useRecipeGenerator({
     isDemo,
