@@ -3,6 +3,7 @@
 import { Recipe } from "@/types/recipe";
 import { MAX_HISTORY_PER_USER } from "@/types/recipeHistory";
 import { supabaseServer } from "@/lib/supabase";
+import { getBearerToken } from "@/lib/bearerToken";
 
 const isSupabaseConfigured =
   !!process.env.NEXT_PUBLIC_SUPABASE_URL &&
@@ -10,10 +11,9 @@ const isSupabaseConfigured =
   !!process.env.SUPABASE_SERVICE_ROLE_KEY;
 
 export async function resolveUserIdFromBearer(authorizationHeader: string | null): Promise<string | null> {
-  if (!authorizationHeader) return null;
-  const match = authorizationHeader.match(/^Bearer\s+(.+)$/i);
-  if (!match) return null;
-  const { data, error } = await supabaseServer.auth.getUser(match[1]);
+  const token = getBearerToken(authorizationHeader);
+  if (!token) return null;
+  const { data, error } = await supabaseServer.auth.getUser(token);
   if (error || !data.user) return null;
   return data.user.id;
 }
